@@ -13,7 +13,7 @@ const LandingPage = () => {
   const t = translations[language]
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white">
+    <div className="min-h-screen bg-white">
       <Hero t={t.hero} />
       <About t={t.about} />
       <Services t={t.services} />
